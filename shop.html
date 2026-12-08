@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shop | Jane's Seamoss Creation</title>
-<meta name="description" content="Shop wild-harvested Caribbean sea moss gels and juices from Jane's Seamoss Creation. 92+ minerals, made fresh weekly in our licensed Orlando kitchen. Fruit, herb, and custom blends.">
-<meta name="keywords" content="sea moss gel, sea moss juice, Irish moss, Caribbean sea moss, Orlando sea moss, wild-harvested sea moss, Jane's Seamoss">
+<title>Shop Wild-Harvested Sea Moss Gel & Juice | Jane's Seamoss Creation | Orlando, FL</title>
+<meta name="description" content="Shop wild-harvested Caribbean sea moss gels and juices from Jane's Seamoss Creation. 92+ minerals. Made fresh weekly in our licensed Orlando kitchen. Fruit gels, herb blends, juices, and raw gold sea moss.">
+<meta name="keywords" content="sea moss gel, sea moss juice, Irish moss, wild-harvested sea moss, Caribbean sea moss, Orlando sea moss, holistic wellness, 92 minerals, Jane's Seamoss Creation">
 <meta name="author" content="Jane's Seamoss Creation">
 <link rel="canonical" href="https://janesseamosshealing.com/shop.html">
 
@@ -173,6 +173,27 @@ window.addEventListener('load', initTailwind);
     </div>
   </div>
 </div>
+<!-- Start Here Guide -->
+<div class="bg-white border-b py-8">
+  <div class="max-w-4xl mx-auto px-6">
+    <p class="text-center text-sm text-gray-500 mb-5">Most people start here</p>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <button onclick="scrollToProduct('mango')" class="text-left border border-gray-200 hover:border-purple rounded-2xl p-5 transition-all">
+        <p class="font-medium">Best daily taste</p>
+        <p class="text-sm text-gray-600 mt-1">Mango or Passionfruit gel — smooth, bright, easy every morning.</p>
+      </button>
+      <button onclick="scrollToProduct('raw-gold')" class="text-left border border-gray-200 hover:border-purple rounded-2xl p-5 transition-all">
+        <p class="font-medium">Make it yourself</p>
+        <p class="text-sm text-gray-600 mt-1">Raw Gold Sea Moss — 1 oz dried, wildcrafted, ready for DIY.</p>
+      </button>
+      <button onclick="scrollToProduct('powerhouse')" class="text-left border border-gray-200 hover:border-purple rounded-2xl p-5 transition-all">
+        <p class="font-medium">Premium boost</p>
+        <p class="text-sm text-gray-600 mt-1">Powerhouse or Vitality — herb blends for deeper support.</p>
+      </button>
+    </div>
+  </div>
+</div>
+
 <!-- Urgency + Guarantee -->
 <div class="bg-white border-b py-6">
     <div class="max-w-4xl mx-auto px-6 text-center">
@@ -190,7 +211,146 @@ window.addEventListener('load', initTailwind);
   <div class="max-w-7xl mx-auto px-6">
     <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-16">
 
-      <!-- SEA MOSS JUICE -->
+      <div class="product-card group" data-category="raw">
+        <div class="overflow-hidden rounded-3xl shadow-sm relative">
+          <video id="raw-seamoss-video" class="w-full aspect-square object-cover rounded-3xl" muted loop playsinline autoplay preload="auto" poster="assets/images/raw-seamoss.jpg">
+            <source src="assets/images/rawseamoss.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="mt-6 text-center">
+          <h3 class="text-2xl font-light">Raw Gold Sea Moss</h3>
+          <div class="text-purple font-semibold text-xl mt-1">$15</div>
+          <p class="text-sm text-gray-600 mt-2">1 oz Dried • Wildcrafted • Perfect for DIY</p>
+          <button onclick="addToCart({id:'raw-seamoss', content_id:'ml9pm6805d', name:'Raw Gold Sea Moss (1 oz)', price:15, details:'Dried Wildcrafted Sea Moss'})"
+            class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="product-card group relative" data-category="fruit">
+        <div class="absolute top-4 left-4 z-10">
+          <span class="bg-purple text-white text-xs font-semibold px-3 py-1 rounded-full">CUSTOMER FAVORITE</span>
+        </div>
+        <div class="overflow-hidden rounded-3xl shadow-sm">
+          <img src="assets/images/mango.jpg" alt="Mango Sea Moss Gel" class="w-full aspect-square object-cover">
+        </div>
+        <div class="mt-6 text-center">
+          <h3 class="text-2xl font-light">Mango</h3>
+          <div class="text-purple font-semibold text-xl mt-1">16oz · $35</div>
+          <p class="text-sm text-gray-600 mt-2">Real mango • Smooth & tropical. Naturally rich in vitamins A and C. A bright daily spoonful that pairs well with warm lemon water or smoothies.</p>
+          <button onclick="addToCart({id:'mango', content_id:'xd32zaotnc', name:'Mango Sea Moss Gel', price:35, details:'16oz • Real mango'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card group relative" data-category="fruit">
+        <div class="absolute top-4 left-4 z-10">
+          <span class="bg-emerald-600 text-white text-xs font-semibold px-3 py-1 rounded-full">BEST SELLER</span>
+        </div>
+        <div class="overflow-hidden rounded-3xl shadow-sm">
+          <img src="assets/images/passion-fruit-seamoss.jpg" alt="Passionfruit Sea Moss Gel" class="w-full aspect-square object-cover">
+        </div>
+        <div class="mt-6 text-center">
+          <h3 class="text-2xl font-light">Passionfruit</h3>
+          <div class="text-purple font-semibold text-xl mt-1">16oz · $35</div>
+          <p class="text-sm text-gray-600 mt-2">Real passionfruit • Tangy & bright. High in vitamin C with a lively tropical tartness. Many guests enjoy it first thing for a fresh start to the day.</p>
+          <button onclick="addToCart({id:'passionfruit', content_id:'5elxshsx9x', name:'Passionfruit Sea Moss Gel', price:35, details:'16oz • Real passionfruit'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card group relative" data-category="fruit">
+        <div class="absolute top-4 left-4 z-10">
+          <span class="bg-deep text-white text-xs font-semibold px-3 py-1 rounded-full">MOST POPULAR</span>
+        </div>
+        <div class="overflow-hidden rounded-3xl shadow-sm">
+          <img src="assets/images/soursop.jpg" alt="Soursop Sea Moss Gel" class="w-full aspect-square object-cover">
+        </div>
+        <div class="mt-6 text-center">
+          <h3 class="text-2xl font-light">Soursop</h3>
+          <div class="text-purple font-semibold text-xl mt-1">16oz · $36</div>
+          <p class="text-sm text-gray-600 mt-2">Real soursop • Creamy & Caribbean. Traditional tropical fruit with a soft, custard-like finish. Loved for its unique flavor and everyday mineral support.</p>
+          <button onclick="addToCart({id:'soursop', content_id:'5elxshsx9x', name:'Soursop Sea Moss Gel', price:36, details:'16oz • Real soursop'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card group relative" data-category="womens">
+        <div class="absolute top-4 left-4 z-10">
+          <span class="bg-purple text-white text-xs font-semibold px-3 py-1 rounded-full">WOMEN’S FAVORITE</span>
+        </div>
+        <div class="overflow-hidden rounded-3xl shadow-sm">
+          <img src="assets/images/womenscycle.jpg" alt="Moon Cycle Moss" class="w-full aspect-square object-cover">
+        </div>
+        <div class="mt-6 text-center">
+          <h3 class="text-2xl font-light">Moon Cycle Moss</h3>
+          <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
+          <p class="text-sm text-gray-600 mt-2">My women's favorite blend • Made with care for your monthly routine. Soft, nourishing, and crafted for consistent daily use during your cycle.</p>
+          <button onclick="addToCart({id:'mooncycle', content_id:'y9115pg998', name:'Moon Cycle Moss', price:40, details:'16oz • Women\'s favorite'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+        </div>
+      </div>
+
+            <div class="product-card group" data-category="herb">
+                <div class="overflow-hidden rounded-3xl shadow-sm">
+                  <img src="assets/images/bloodpressure.jpg" alt="Bladderwrack Blend Gel" class="w-full aspect-square object-cover">
+                </div>
+                <div class="mt-6 text-center">
+                  <h3 class="text-2xl font-light">Bladderwrack Blend</h3>
+                  <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
+                  <p class="text-sm text-gray-600 mt-2">Bladderwrack • Sea moss • Earthy & mineral-rich. A classic sea vegetable pairing that brings natural iodine and a briny depth. Traditional kitchen staple for mineral-focused routines.</p>
+                  <button onclick="addToCart({id:'bloodpressure', content_id:'y9115pg998', name:'Bladderwrack Blend', price:40, details:'16oz • Bladderwrack'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+                </div>
+              </div>
+
+              <div class="product-card group" data-category="herb">
+                <div class="overflow-hidden rounded-3xl shadow-sm">
+                  <img src="assets/images/vitality.jpg" alt="Vitality Gel" class="w-full aspect-square object-cover">
+                </div>
+                <div class="mt-6 text-center">
+                  <h3 class="text-2xl font-light">Vitality</h3>
+                  <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
+                  <p class="text-sm text-gray-600 mt-2">Horny goat weed • Sea moss • A men's favorite. Traditional herb with a mild earthy taste. Often chosen for daily energy and vitality support.</p>
+                  <button onclick="addToCart({id:'vitality', content_id:'y9115pg998', name:'Vitality Gel', price:40, details:'16oz • Horny goat weed'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+                </div>
+              </div>
+
+              <div class="product-card group relative" data-category="herb">
+                <div class="absolute top-4 left-4 z-10">
+                  <span class="bg-deep text-white text-xs font-semibold px-3 py-1 rounded-full">PREMIUM</span>
+                </div>
+                <div class="overflow-hidden rounded-3xl shadow-sm">
+                  <img src="assets/images/powerhousegel.jpg" alt="Powerhouse Gel" class="w-full aspect-square object-cover">
+                </div>
+                <div class="mt-6 text-center">
+                  <h3 class="text-2xl font-light">Powerhouse</h3>
+                  <div class="text-purple font-semibold text-xl mt-1">16oz · $45</div>
+                  <p class="text-sm text-gray-600 mt-2">Shilajit • Sea moss • My premium blend. Traditional mountain resin that adds rich, smoky depth and supports mineral absorption in the gel.</p>
+                  <button onclick="addToCart({id:'powerhouse', content_id:'y9115pg998', name:'Powerhouse Gel', price:45, details:'16oz • Shilajit'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+                </div>
+              </div>
+
+              <div class="product-card group" data-category="herb">
+                <div class="overflow-hidden rounded-3xl shadow-sm">
+                  <img src="assets/images/jointrelief.jpg" alt="Black Seed Blend Gel" class="w-full aspect-square object-cover">
+                </div>
+                <div class="mt-6 text-center">
+                  <h3 class="text-2xl font-light">Black Seed Blend</h3>
+                  <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
+                  <p class="text-sm text-gray-600 mt-2">Black seed oil • Sea moss • Bold & nutty. Cold-pressed black seed oil with a peppery finish. A traditional blend chosen for everyday wellness.</p>
+                  <button onclick="addToCart({id:'joint', content_id:'y9115pg998', name:'Black Seed Blend', price:40, details:'16oz • Black seed oil'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+                </div>
+              </div>
+
+              <div class="product-card group" data-category="herb">
+                <div class="overflow-hidden rounded-3xl shadow-sm">
+                  <img src="assets/images/brainsupport.jpg" alt="Ashwagandha Blend Gel" class="w-full aspect-square object-cover">
+                </div>
+                <div class="mt-6 text-center">
+                  <h3 class="text-2xl font-light">Ashwagandha Blend</h3>
+                  <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
+                  <p class="text-sm text-gray-600 mt-2">Ashwagandha • Sea moss • A calm-morning ritual. Traditional adaptogen with a mild earthy taste. Many enjoy it as part of a steady daily spoon.</p>
+                  <button onclick="addToCart({id:'brain', content_id:'y9115pg998', name:'Ashwagandha Blend', price:40, details:'16oz • Ashwagandha'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
+                </div>
+              </div>
+
       <div class="product-card group relative" data-category="juice">
         <div class="absolute top-4 left-4 z-10">
           <span class="bg-emerald-600 text-white text-xs font-semibold px-3 py-1 rounded-full">BEST SELLER</span>
@@ -208,7 +368,6 @@ window.addEventListener('load', initTailwind);
         </div>
       </div>
 
-      <!-- Pineapple Ginger Juice (new) -->
       <div class="product-card group relative" data-category="juice">
         <div class="absolute top-4 left-4 z-10">
           <span class="bg-purple text-white text-xs font-semibold px-3 py-1 rounded-full">Limited batch</span>
@@ -224,7 +383,6 @@ window.addEventListener('load', initTailwind);
         </div>
       </div>
 
-      <!-- Sea Moss Juice with Herbs (new) -->
       <div class="product-card group" data-category="juice">
         <div class="overflow-hidden rounded-3xl shadow-sm bg-green-50 flex items-center justify-center aspect-square">
           <span class="text-6xl">🌿</span>
@@ -237,7 +395,6 @@ window.addEventListener('load', initTailwind);
         </div>
       </div>
 
-      <!-- Stock the Fridge Bundle -->
       <div class="product-card group" data-category="bundle">
         <div class="overflow-hidden rounded-3xl shadow-sm bg-lightpurple/30 flex items-center justify-center aspect-square">
           <span class="text-6xl">📦</span>
@@ -250,7 +407,6 @@ window.addEventListener('load', initTailwind);
         </div>
       </div>
 
-      <!-- Gel + Juice Starter Bundle -->
       <div class="product-card group" data-category="bundle">
         <div class="overflow-hidden rounded-3xl shadow-sm bg-purple/10 flex items-center justify-center aspect-square">
           <span class="text-6xl">✨</span>
@@ -263,57 +419,6 @@ window.addEventListener('load', initTailwind);
         </div>
       </div>
 
-      <!-- Raw Gold Sea Moss -->
-      <div class="product-card group" data-category="raw">
-        <div class="overflow-hidden rounded-3xl shadow-sm relative">
-          <video id="raw-seamoss-video" class="w-full aspect-square object-cover rounded-3xl" muted loop playsinline preload="metadata" poster="assets/images/raw-seamoss.jpg">
-            <source src="assets/images/rawseamoss.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="mt-6 text-center">
-          <h3 class="text-2xl font-light">Raw Gold Sea Moss</h3>
-          <div class="text-purple font-semibold text-xl mt-1">$15</div>
-          <p class="text-sm text-gray-600 mt-2">1 oz Dried • Wildcrafted • Perfect for DIY</p>
-          <button onclick="addToCart({id:'raw-seamoss', content_id:'ml9pm6805d', name:'Raw Gold Sea Moss (1 oz)', price:15, details:'Dried Wildcrafted Sea Moss'})"
-            class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">
-            Add to Cart
-          </button>
-        </div>
-      </div>
-
-      <!-- Mango -->
-      <div class="product-card group relative" data-category="fruit">
-        <div class="absolute top-4 left-4 z-10">
-          <span class="bg-purple text-white text-xs font-semibold px-3 py-1 rounded-full">CUSTOMER FAVORITE</span>
-        </div>
-        <div class="overflow-hidden rounded-3xl shadow-sm">
-          <img src="assets/images/mango.jpg" alt="Mango Sea Moss Gel" class="w-full aspect-square object-cover">
-        </div>
-        <div class="mt-6 text-center">
-          <h3 class="text-2xl font-light">Mango</h3>
-          <div class="text-purple font-semibold text-xl mt-1">16oz · $35</div>
-          <p class="text-sm text-gray-600 mt-2">Real mango • Smooth & tropical. Naturally rich in vitamins A and C. A bright daily spoonful that pairs well with warm lemon water or smoothies.</p>
-          <button onclick="addToCart({id:'mango', content_id:'xd32zaotnc', name:'Mango Sea Moss Gel', price:35, details:'16oz • Real mango'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-        </div>
-      </div>
-
-      <!-- Passionfruit -->
-      <div class="product-card group relative" data-category="fruit">
-        <div class="absolute top-4 left-4 z-10">
-          <span class="bg-emerald-600 text-white text-xs font-semibold px-3 py-1 rounded-full">BEST SELLER</span>
-        </div>
-        <div class="overflow-hidden rounded-3xl shadow-sm">
-          <img src="assets/images/passion-fruit-seamoss.jpg" alt="Passionfruit Sea Moss Gel" class="w-full aspect-square object-cover">
-        </div>
-        <div class="mt-6 text-center">
-          <h3 class="text-2xl font-light">Passionfruit</h3>
-          <div class="text-purple font-semibold text-xl mt-1">16oz · $35</div>
-          <p class="text-sm text-gray-600 mt-2">Real passionfruit • Tangy & bright. High in vitamin C with a lively tropical tartness. Many guests enjoy it first thing for a fresh start to the day.</p>
-          <button onclick="addToCart({id:'passionfruit', content_id:'5elxshsx9x', name:'Passionfruit Sea Moss Gel', price:35, details:'16oz • Real passionfruit'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-        </div>
-      </div>
-
-      <!-- Blackberry -->
       <div class="product-card group" data-category="fruit">
         <div class="overflow-hidden rounded-3xl shadow-sm">
           <img src="assets/images/blackberry.jpg" alt="Blackberry Sea Moss Gel" class="w-full aspect-square object-cover">
@@ -326,23 +431,6 @@ window.addEventListener('load', initTailwind);
         </div>
       </div>
 
-      <!-- Soursop -->
-      <div class="product-card group relative" data-category="fruit">
-        <div class="absolute top-4 left-4 z-10">
-          <span class="bg-deep text-white text-xs font-semibold px-3 py-1 rounded-full">MOST POPULAR</span>
-        </div>
-        <div class="overflow-hidden rounded-3xl shadow-sm">
-          <img src="assets/images/soursop.jpg" alt="Soursop Sea Moss Gel" class="w-full aspect-square object-cover">
-        </div>
-        <div class="mt-6 text-center">
-          <h3 class="text-2xl font-light">Soursop</h3>
-          <div class="text-purple font-semibold text-xl mt-1">16oz · $36</div>
-          <p class="text-sm text-gray-600 mt-2">Real soursop • Creamy & Caribbean. Traditional tropical fruit with a soft, custard-like finish. Loved for its unique flavor and everyday mineral support.</p>
-          <button onclick="addToCart({id:'soursop', content_id:'5elxshsx9x', name:'Soursop Sea Moss Gel', price:36, details:'16oz • Real soursop'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-        </div>
-      </div>
-
-      <!-- Strawberry -->
       <div class="product-card group" data-category="fruit">
         <div class="overflow-hidden rounded-3xl shadow-sm">
           <img src="assets/images/strawberry.jpg" alt="Strawberry Sea Moss Gel" class="w-full aspect-square object-cover">
@@ -355,7 +443,6 @@ window.addEventListener('load', initTailwind);
         </div>
       </div>
 
-      <!-- Pineapple -->
       <div class="product-card group" data-category="fruit">
         <div class="overflow-hidden rounded-3xl shadow-sm">
           <img src="assets/images/pineapple.jpg" alt="Pineapple Sea Moss Gel" class="w-full aspect-square object-cover">
@@ -368,65 +455,6 @@ window.addEventListener('load', initTailwind);
         </div>
       </div>
 
-      <!-- Moon Cycle Moss -->
-      <div class="product-card group relative" data-category="womens">
-        <div class="absolute top-4 left-4 z-10">
-          <span class="bg-purple text-white text-xs font-semibold px-3 py-1 rounded-full">WOMEN’S FAVORITE</span>
-        </div>
-        <div class="overflow-hidden rounded-3xl shadow-sm">
-          <img src="assets/images/womenscycle.jpg" alt="Moon Cycle Moss" class="w-full aspect-square object-cover">
-        </div>
-        <div class="mt-6 text-center">
-          <h3 class="text-2xl font-light">Moon Cycle Moss</h3>
-          <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
-          <p class="text-sm text-gray-600 mt-2">My women's favorite blend • Made with care for your monthly routine. Soft, nourishing, and crafted for consistent daily use during your cycle.</p>
-          <button onclick="addToCart({id:'mooncycle', content_id:'y9115pg998', name:'Moon Cycle Moss', price:40, details:'16oz • Women\'s favorite'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-        </div>
-      </div>
-
-            <!-- Bladderwrack Blend -->
-            <div class="product-card group" data-category="herb">
-                <div class="overflow-hidden rounded-3xl shadow-sm">
-                  <img src="assets/images/bloodpressure.jpg" alt="Bladderwrack Blend Gel" class="w-full aspect-square object-cover">
-                </div>
-                <div class="mt-6 text-center">
-                  <h3 class="text-2xl font-light">Bladderwrack Blend</h3>
-                  <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
-                  <p class="text-sm text-gray-600 mt-2">Bladderwrack • Sea moss • Earthy & mineral-rich. A classic sea vegetable pairing that brings natural iodine and a briny depth. Traditional kitchen staple for mineral-focused routines.</p>
-                  <button onclick="addToCart({id:'bloodpressure', content_id:'y9115pg998', name:'Bladderwrack Blend', price:40, details:'16oz • Bladderwrack'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-                </div>
-              </div>
-        
-              <!-- Vitality -->
-              <div class="product-card group" data-category="herb">
-                <div class="overflow-hidden rounded-3xl shadow-sm">
-                  <img src="assets/images/vitality.jpg" alt="Vitality Gel" class="w-full aspect-square object-cover">
-                </div>
-                <div class="mt-6 text-center">
-                  <h3 class="text-2xl font-light">Vitality</h3>
-                  <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
-                  <p class="text-sm text-gray-600 mt-2">Horny goat weed • Sea moss • A men's favorite. Traditional herb with a mild earthy taste. Often chosen for daily energy and vitality support.</p>
-                  <button onclick="addToCart({id:'vitality', content_id:'y9115pg998', name:'Vitality Gel', price:40, details:'16oz • Horny goat weed'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-                </div>
-              </div>
-        
-              <!-- Powerhouse -->
-              <div class="product-card group relative" data-category="herb">
-                <div class="absolute top-4 left-4 z-10">
-                  <span class="bg-deep text-white text-xs font-semibold px-3 py-1 rounded-full">PREMIUM</span>
-                </div>
-                <div class="overflow-hidden rounded-3xl shadow-sm">
-                  <img src="assets/images/powerhousegel.jpg" alt="Powerhouse Gel" class="w-full aspect-square object-cover">
-                </div>
-                <div class="mt-6 text-center">
-                  <h3 class="text-2xl font-light">Powerhouse</h3>
-                  <div class="text-purple font-semibold text-xl mt-1">16oz · $45</div>
-                  <p class="text-sm text-gray-600 mt-2">Shilajit • Sea moss • My premium blend. Traditional mountain resin that adds rich, smoky depth and supports mineral absorption in the gel.</p>
-                  <button onclick="addToCart({id:'powerhouse', content_id:'y9115pg998', name:'Powerhouse Gel', price:45, details:'16oz • Shilajit'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-                </div>
-              </div>
-        
-              <!-- Ginger Blend -->
               <div class="product-card group" data-category="herb">
                 <div class="overflow-hidden rounded-3xl shadow-sm">
                   <img src="assets/images/immunity.jpg" alt="Ginger Blend Gel" class="w-full aspect-square object-cover">
@@ -438,34 +466,7 @@ window.addEventListener('load', initTailwind);
                   <button onclick="addToCart({id:'immunity', content_id:'y9115pg998', name:'Ginger Blend', price:40, details:'16oz • Ginger'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
                 </div>
               </div>
-        
-              <!-- Black Seed Blend -->
-              <div class="product-card group" data-category="herb">
-                <div class="overflow-hidden rounded-3xl shadow-sm">
-                  <img src="assets/images/jointrelief.jpg" alt="Black Seed Blend Gel" class="w-full aspect-square object-cover">
-                </div>
-                <div class="mt-6 text-center">
-                  <h3 class="text-2xl font-light">Black Seed Blend</h3>
-                  <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
-                  <p class="text-sm text-gray-600 mt-2">Black seed oil • Sea moss • Bold & nutty. Cold-pressed black seed oil with a peppery finish. A traditional blend chosen for everyday wellness.</p>
-                  <button onclick="addToCart({id:'joint', content_id:'y9115pg998', name:'Black Seed Blend', price:40, details:'16oz • Black seed oil'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-                </div>
-              </div>
-        
-              <!-- Ashwagandha Blend -->
-              <div class="product-card group" data-category="herb">
-                <div class="overflow-hidden rounded-3xl shadow-sm">
-                  <img src="assets/images/brainsupport.jpg" alt="Ashwagandha Blend Gel" class="w-full aspect-square object-cover">
-                </div>
-                <div class="mt-6 text-center">
-                  <h3 class="text-2xl font-light">Ashwagandha Blend</h3>
-                  <div class="text-purple font-semibold text-xl mt-1">16oz · $40</div>
-                  <p class="text-sm text-gray-600 mt-2">Ashwagandha • Sea moss • A calm-morning ritual. Traditional adaptogen with a mild earthy taste. Many enjoy it as part of a steady daily spoon.</p>
-                  <button onclick="addToCart({id:'brain', content_id:'y9115pg998', name:'Ashwagandha Blend', price:40, details:'16oz • Ashwagandha'})" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Add to Cart</button>
-                </div>
-              </div>
-        
-              <!-- Pet Wellness -->
+
               <div class="product-card group" data-category="pets">
                 <div class="overflow-hidden rounded-3xl shadow-sm">
                   <img src="assets/images/pets-placeholder.jpg" alt="Pet Wellness Gel" class="w-full aspect-square object-cover">
@@ -477,10 +478,10 @@ window.addEventListener('load', initTailwind);
                   <button onclick="alert('Pet Wellness Gel is coming soon!')" class="mt-6 w-full bg-purple hover:bg-deep text-white py-4 rounded-3xl font-medium transition-all">Get Early Access</button>
                 </div>
               </div>
-        
-            </div>
-          </div>
-        </section>
+
+</div>
+  </div>
+</section>
         
         <!-- Professional Disclaimer -->
         <section class="bg-gray-50 border-t py-10">
@@ -957,7 +958,39 @@ window.addEventListener('load', initTailwind);
           updateCartCount();
         });
 
-        // Init
+        function filterCategory(category) {
+  document.querySelectorAll('.product-card').forEach(card => {
+    const cat = card.getAttribute('data-category');
+    card.style.display = (category === 'all' || cat === category) ? '' : 'none';
+  });
+  document.querySelectorAll('button[onclick^="filterCategory"]').forEach(btn => {
+    btn.classList.remove('bg-white', 'shadow-sm', 'text-purple', 'border', 'border-purple/30');
+  });
+  if (event && event.target) {
+    event.target.classList.add('bg-white', 'shadow-sm', 'text-purple', 'border', 'border-purple/30');
+  }
+}
+function scrollToProduct(key) {
+  const map = {
+    'mango': 'Mango',
+    'raw-gold': 'Raw Gold Sea Moss',
+    'powerhouse': 'Powerhouse'
+  };
+  const name = map[key];
+  if (!name) return;
+  const cards = document.querySelectorAll('.product-card');
+  for (const card of cards) {
+    const h = card.querySelector('h3');
+    if (h && h.textContent.includes(name)) {
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      card.classList.add('ring-2', 'ring-purple', 'ring-offset-2');
+      setTimeout(() => card.classList.remove('ring-2', 'ring-purple', 'ring-offset-2'), 2000);
+      break;
+    }
+  }
+}
+
+// Init
         document.addEventListener('DOMContentLoaded', function() {
           initDeliveryCards();
           const saved = localStorage.getItem('cart');
