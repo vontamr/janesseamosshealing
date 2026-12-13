@@ -1,1 +1,4 @@
 backend/.env
+.env
+backend/users.json
+node_modules/

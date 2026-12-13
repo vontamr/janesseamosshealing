@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Example Owner",
+      "email": "owner@example.com",
+      "passwordHash": "<bcrypt hash from: node scripts/hash-password.js>",
+      "location": "Example Location",
+      "role": "owner"
+    }
+  ]
+}

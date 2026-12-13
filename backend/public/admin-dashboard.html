@@ -136,7 +136,11 @@
 // Load dashboard data from server
 async function loadDashboardData() {
     try {
-        const res = await fetch('/api/dashboard');
+        const res = await fetch('/api/dashboard', { credentials: 'same-origin' });
+        if (res.status === 401) {
+            window.location.href = '/admin-login.html';
+            return;
+        }
         const data = await res.json();
 
         // Update stats
@@ -207,7 +211,8 @@ function setCurrentDate() {
 
 function logout() {
     if (confirm("Logout from admin?")) {
-        window.location.href = "/admin/login";
+        document.cookie = "adminToken=; Max-Age=0; path=/";
+        fetch("/admin/logout", { method: "POST" }).finally(() => { window.location.href = "/admin-login.html"; });
     }
 }
 
