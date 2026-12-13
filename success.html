@@ -87,7 +87,7 @@
     const sessionId = urlParams.get('session_id');
     
     if (sessionId) {
-        fetch('https://your-render-url.onrender.com/retrieve-session', {
+        fetch('https://janesse-seamoss-backend.onrender.com/retrieve-session', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ session_id: sessionId })
@@ -95,9 +95,9 @@
         .then(res => res.json())
         .then(data => {
             // Send to Formspree for notification
-            fetch('https://formspree.io/f/YOUR_FORM_ID', {
+            fetch('https://formspree.io/f/xjgzrwry', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                 body: JSON.stringify({
                     _subject: `New Order #${data.id}`,
                     customer_email: data.customer_email,
